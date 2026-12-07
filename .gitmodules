@@ -1,12 +1,12 @@
 [submodule "hostel-frontend"]
 	path = hostel-frontend
-	url = https://github.com/workonlly/hostel-frontend.git
+	url = https://github.com/Anilove-23/hostel-frontend.git
 [submodule "hostel-backend"]
 	path = hostel-backend
-	url = https://github.com/workonlly/hostel-backend.git
+	url = https://github.com/Anilove-23/NITH-BACKEND.git
 [submodule "hostel-authority"]
 	path = hostel-authority
-	url = https://github.com/workonlly/hostel-authority.git
+	url = https://github.com/Anilove-23/hostel-authority.git
 [submodule "hostel-guard"]
 	path = hostel-guard
-	url = https://github.com/workonlly/hostel-guard.git
+	url = https://github.com/Anilove-23/hostel-guard.git
